@@ -11,5 +11,5 @@ Welcome to the SrujanaWeb wiki!
 ![](https://github.com/SrujanaBarla/SrujanaWeb/blob/main/Documentation/Repo%20and%20Pull%20request.png)
 6) Creating an issue and describing pull request
 ![](https://github.com/SrujanaBarla/SrujanaWeb/blob/main/Documentation/Issue%20and%20pull%20request.png)
-7) Forking Repository
+7) Fork Repository
 ![](https://github.com/SrujanaBarla/SrujanaWeb/blob/main/Documentation/fork.png)
